@@ -185,9 +185,10 @@ The 5G datasets contain performance indicators related to NR network traffic, co
 - The exact measurement units for energy consumption and data volume should be confirmed using the original dataset documentation.
 - CQI rank columns are documented as separate rank measurements; their precise interpretation should be verified against the dataset's original technical documentation.
 
+## Data quality
 
-<br><br>
-# Data Quality Profiling
+check profiling notebooks 
+
 
 
 
